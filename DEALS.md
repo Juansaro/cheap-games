@@ -1,6 +1,6 @@
-# Ofertas — 2026-11-28 17:01 (Bogotá)
+# Ofertas — 2026-11-29 17:02 (Bogotá)
 
-Última actualización: **2026-11-28 17:01** (America/Bogota).
+Última actualización: **2026-11-29 17:02** (America/Bogota).
 Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Halo: The Master Chief Collection
@@ -14,8 +14,8 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **DOOM** (Steam PC, base) — COL$ 9.980 ~~COL$ 49.900~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/379720/)
 - **The Elder Scrolls V: Skyrim VR** (Steam PC, base) — COL$ 33.999 ~~COL$ 169.999~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/611670/)
 - **Dishonored®: Death of the Outsider™** (Steam PC, base) — COL$ 18.000 ~~COL$ 90.000~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/614570/)
-- **Prey** (Steam PC, base) — COL$ 23.199 ~~COL$ 115.999~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/480490/)
 - **Dishonored 2** (Steam PC, base) — COL$ 18.000 ~~COL$ 90.000~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/403640/)
+- **Prey** (Steam PC, base) — COL$ 23.199 ~~COL$ 115.999~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/480490/)
 - **DEATHLOOP** (Steam PC, base) — COL$ 35.999 ~~COL$ 179.999~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/1252330/)
 - **The Elder Scrolls IV: Oblivion® Game of the Year Edition (2009)** (Steam PC, base) — COL$ 6.980 ~~COL$ 34.900~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/22330/)
 - **RAGE 2** (Steam PC, base) — COL$ 24.000 ~~COL$ 120.000~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/548570/)
@@ -35,7 +35,6 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Gears Tactics** (Steam PC, base) — COL$ 32.475 ~~COL$ 129.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/1184050/)
 - **Rise of Nations: Extended Edition** (Steam PC, base) — COL$ 10.000 ~~COL$ 40.000~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/287450/)
 - **As Dusk Falls** (Steam PC, base) — COL$ 32.250 ~~COL$ 129.000~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/1341820/)
-- 🆕 **Killer Instinct: Anniversary Edition** (Steam PC, dlc) — COL$ 32.475 ~~COL$ 129.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/2625580/)
 - **The Elder Scrolls® Online** (Steam PC, base) — COL$ 12.475 ~~COL$ 49.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/306130/)
 - **Fallout 3: Game of the Year Edition** (Steam PC, base) — COL$ 19.975 ~~COL$ 79.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/22370/)
 - **Wolfenstein: The New Order** (Steam PC, base) — COL$ 14.975 ~~COL$ 59.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/201810/)
@@ -44,8 +43,8 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Fallout Tactics: Brotherhood of Steel** (Steam PC, base) — COL$ 5.875 ~~COL$ 23.500~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/38420/)
 - **The Evil Within** (Steam PC, base) — COL$ 17.499 ~~COL$ 69.999~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/268050/)
 - **Wolfenstein: The Old Blood** (Steam PC, base) — COL$ 10.000 ~~COL$ 40.000~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/350080/)
-- **Fallout 4 VR** (Steam PC, base) — COL$ 42.499 ~~COL$ 169.999~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/611660/)
 - **Wolfenstein: Youngblood** (Steam PC, base) — COL$ 15.000 ~~COL$ 60.000~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/1056960/)
+- **Fallout 4 VR** (Steam PC, base) — COL$ 42.499 ~~COL$ 169.999~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/611660/)
 - **Fallout: A Post Nuclear Role Playing Game** (Steam PC, base) — COL$ 5.875 ~~COL$ 23.500~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/38400/)
 - **Fallout 2: A Post Nuclear Role Playing Game** (Steam PC, base) — COL$ 5.875 ~~COL$ 23.500~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/38410/)
 - **Fallout 3** (Steam PC, base) — COL$ 9.975 ~~COL$ 39.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/22300/)
@@ -85,12 +84,13 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Forza Motorsport** (Steam PC, base) — COL$ 111.960 ~~COL$ 279.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2440510/)
 - **Grounded** (Steam PC, base) — COL$ 63.960 ~~COL$ 159.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/962130/)
 - **The Outer Worlds 2** (Steam PC, base) — COL$ 111.960 ~~COL$ 279.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1449110/)
+- **Forza Horizon 5: Hot Wheels** (Steam PC, dlc) — COL$ 31.960 ~~COL$ 79.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1613280/)
 - **Ara History Untold: Anniversary Edition ** (Steam PC, base) — COL$ 59.960 ~~COL$ 149.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2021880/)
-- 🆕 **Forza Horizon 5: Hot Wheels** (Steam PC, dlc) — COL$ 31.960 ~~COL$ 79.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1613280/)
+- 🆕 **Forza Horizon 5 Rally Adventure** (Steam PC, dlc) — COL$ 31.960 ~~COL$ 79.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1613281/)
 - **DOOM + DOOM II** (Steam PC, base) — COL$ 15.999 ~~COL$ 39.999~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2280/)
-- **Quake II** (Steam PC, base) — COL$ 12.000 ~~COL$ 30.000~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2320/)
 - **Quake** (Steam PC, base) — COL$ 12.000 ~~COL$ 30.000~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2310/)
 - **Quake III Arena** (Steam PC, base) — COL$ 13.160 ~~COL$ 32.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2200/)
+- **Quake II** (Steam PC, base) — COL$ 12.000 ~~COL$ 30.000~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/2320/)
 - **DOOM 64** (Steam PC, base) — COL$ 5.960 ~~COL$ 14.900~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1148590/)
 - **Quantum Break - Original Game Soundtrack** (Steam PC, base) — COL$ 9.400 ~~COL$ 23.500~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/514800/)
 - **Age of Mythology: Retold** (Steam PC, base) — COL$ 44.950 ~~COL$ 89.900~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/1934680/)
@@ -109,9 +109,9 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Fallout 76 - Deathclaw Pet Bundle** (Steam PC, bundle) — COL$ 71.940 ~~COL$ 119.900~~ (−40%) · [Ver oferta](https://store.steampowered.com/app/4712160/)
 - **Age of Empires II: Definitive Edition** (Steam PC, base) — COL$ 53.533 ~~COL$ 79.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/813780/)
 - **Age of Empires II: DE - Chronicles: Alexander the Great** (Steam PC, dlc) — COL$ 30.753 ~~COL$ 45.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/3793540/)
-- **Age of Empires: Definitive Edition** (Steam PC, base) — COL$ 26.733 ~~COL$ 39.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/1017900/)
-- **Age of Empires II: DE - Chronicles: Battle for Greece** (Steam PC, dlc) — COL$ 30.753 ~~COL$ 45.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/2805520/)
 - **Age of Mythology: Retold - Obsidian Mirror** (Steam PC, dlc) — COL$ 40.133 ~~COL$ 59.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/4197940/)
+- **Age of Empires II: DE - Chronicles: Battle for Greece** (Steam PC, dlc) — COL$ 30.753 ~~COL$ 45.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/2805520/)
+- **Age of Empires: Definitive Edition** (Steam PC, base) — COL$ 26.733 ~~COL$ 39.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/1017900/)
 - **Heretic + Hexen** (Steam PC, base) — COL$ 40.133 ~~COL$ 59.900~~ (−33%) · [Ver oferta](https://store.steampowered.com/app/3286930/)
 - **Microsoft Flight Simulator 2024** (Steam PC, base) — COL$ 195.930 ~~COL$ 279.900~~ (−30%) · [Ver oferta](https://store.steampowered.com/app/2537590/)
 - **Gears of War: E-Day** (Steam PC, base) — COL$ 195.930 ~~COL$ 279.900~~ (−30%) · [Ver oferta](https://store.steampowered.com/app/3010850/)
@@ -130,7 +130,6 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Halo 4** (Steam PC, dlc) — COL$ 9.997 ~~COL$ 39.990~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/1064273/)
 
 ## Microsoft Store / Xbox PC
-- **Wolfenstein II: The New Colossus** (Xbox PC, base) — $ 19.185 ~~$ 127.900~~ (−85%) · [Ver oferta](https://www.microsoft.com/store/productId/9NDBKK9G0FHL?rtc=1)
 - **Halo: The Master Chief Collection** (Xbox PC, base) — $ 39.975 ~~$ 159.900~~ (−75%) · [Ver oferta](https://www.microsoft.com/store/productId/9NTM9HXNLSZX?rtc=1)
 - **Halo: Combat Evolved Anniversary** (Xbox PC, base) — $ 9.975 ~~$ 39.900~~ (−75%) · [Ver oferta](https://www.microsoft.com/store/productId/9NWQMVSB63N4?rtc=1)
 - **Halo REACH** (Xbox PC, base) — $ 9.975 ~~$ 39.900~~ (−75%) · [Ver oferta](https://www.microsoft.com/store/productId/9N9WZT3PJ27W?rtc=1)
