@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-11-29T22:02:52.161Z",
-  "updatedAtBogota": "2026-11-29 17:02",
+  "updatedAt": "2026-12-01T05:23:25.311Z",
+  "updatedAtBogota": "2026-12-01 00:23",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -1894,6 +1894,31 @@
       "publisher": "Xbox Game Studios",
       "playAnywhere": true,
       "isNew": false
+    },
+    {
+      "id": "xboxpc-9NJCVGS6T30K",
+      "storeId": "9NJCVGS6T30K",
+      "name": "South of Midnight",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 67499,
+      "pricePrevious": 89999,
+      "discountPercent": 25,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 67.499",
+      "pricePreviousLabel": "$ 89.999",
+      "dealEndsAt": "2026-12-03T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2026-12-03 04:59",
+      "url": "https://www.microsoft.com/store/productId/9NJCVGS6T30K?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.45547.13678609147241298.c742bfe1-6624-4d6a-800e-503c12872c58.e240d226-a024-4880-9c66-0f0f15b8a378",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Xbox Game Studios",
+      "playAnywhere": true,
+      "isNew": true
     },
     {
       "id": "xboxpc-9N759W6RB0J7",
