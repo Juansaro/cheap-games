@@ -14,12 +14,62 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-01T05:23:25.311Z",
-  "updatedAtBogota": "2026-12-01 00:23",
+  "updatedAt": "2026-12-02T12:50:37.392Z",
+  "updatedAtBogota": "2026-12-02 07:50",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
   "deals": [
+    {
+      "id": "xboxpc-9NDBKK9G0FHL",
+      "storeId": "9NDBKK9G0FHL",
+      "name": "Wolfenstein II: The New Colossus",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 19185,
+      "pricePrevious": 127900,
+      "discountPercent": 85,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 19.185",
+      "pricePreviousLabel": "$ 127.900",
+      "dealEndsAt": "2026-12-03T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2026-12-03 04:59",
+      "url": "https://www.microsoft.com/store/productId/9NDBKK9G0FHL?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.16870.13962055139666078.986125ff-0b8d-449b-b456-2db23128a1e6.39d8fa0d-79c2-4691-85cb-b61ede864f59",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Bethesda Softworks",
+      "playAnywhere": false,
+      "isNew": true
+    },
+    {
+      "id": "xboxpc-9NKGNMNK3K3Z",
+      "storeId": "9NKGNMNK3K3Z",
+      "name": "Fallout 76 (PC)",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 29980,
+      "pricePrevious": 149900,
+      "discountPercent": 80,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 29.980",
+      "pricePreviousLabel": "$ 149.900",
+      "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
+      "dealEndsAtBogota": "2026-12-16 14:59",
+      "url": "https://www.microsoft.com/store/productId/9NKGNMNK3K3Z?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.61680.13657086471689364.e0360782-acf3-4e4e-a4a8-f64c1c2abcea.741b388f-965d-412c-8200-3733d5cf5f73",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Bethesda Softworks",
+      "playAnywhere": false,
+      "isNew": true
+    },
     {
       "id": "xboxpc-9NTM9HXNLSZX",
       "storeId": "9NTM9HXNLSZX",
@@ -1157,8 +1207,8 @@
       "currency": "COP",
       "priceCurrentLabel": "$ 111.960",
       "pricePreviousLabel": "$ 279.900",
-      "dealEndsAt": "2026-12-01T23:59:59.0000000Z",
-      "dealEndsAtBogota": "2026-12-01 18:59",
+      "dealEndsAt": "2026-12-03T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2026-12-03 04:59",
       "url": "https://www.microsoft.com/store/productId/9P8RMKXRML7D?rtc=1",
       "image": "//store-images.s-microsoft.com/image/apps.1625.14086924108488409.5098cc78-dcb3-4bc1-858f-48fa36bb7026.82fc166e-9b79-4523-90d9-560ddb388864",
       "confirmed": true,
@@ -1918,7 +1968,7 @@
       ],
       "publisher": "Xbox Game Studios",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N759W6RB0J7",
