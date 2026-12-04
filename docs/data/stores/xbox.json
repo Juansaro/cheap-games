@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-03T17:01:08.353Z",
-  "updatedAtBogota": "2026-12-03 12:01",
+  "updatedAt": "2026-12-04T22:18:09.611Z",
+  "updatedAtBogota": "2026-12-04 17:18",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -396,21 +396,21 @@
       "isNew": false
     },
     {
-      "id": "xboxpc-C1MHJK6RKDVM",
-      "storeId": "C1MHJK6RKDVM",
-      "name": "Fallout 4: Far Harbor",
+      "id": "xboxpc-BNTNDKMWBR9Q",
+      "storeId": "BNTNDKMWBR9Q",
+      "name": "Fallout 4: Vault-Tec Workshop",
       "platform": "Xbox PC",
       "kind": "base",
-      "priceCurrent": 23160,
-      "pricePrevious": 57900,
+      "priceCurrent": 7560,
+      "pricePrevious": 18900,
       "discountPercent": 60,
       "currency": "COP",
-      "priceCurrentLabel": "$ 23.160",
-      "pricePreviousLabel": "$ 57.900",
+      "priceCurrentLabel": "$ 7.560",
+      "pricePreviousLabel": "$ 18.900",
       "dealEndsAt": "2026-12-17T09:59:59.0000000Z",
       "dealEndsAtBogota": "2026-12-17 04:59",
-      "url": "https://www.microsoft.com/store/productId/C1MHJK6RKDVM?rtc=1",
-      "image": "//store-images.s-microsoft.com/image/apps.62805.14621119529978797.b140bdd5-991e-41c8-b41a-5923ca9f9600.9005c0a2-a6ad-4cfb-a409-8a3cab63273d",
+      "url": "https://www.microsoft.com/store/productId/BNTNDKMWBR9Q?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.51591.13531684274356547.d6e4b8a9-0f2c-4004-b7dd-5ae697febf56.8aca050a-8d95-44ba-bdab-5edc4a72f593",
       "confirmed": true,
       "sources": [
         "ms-display-catalog",
@@ -443,7 +443,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9P2VGCTBMM52",
@@ -568,7 +568,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N099DG3GHGW",
@@ -593,7 +593,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N4XW3N02MNJ",
@@ -668,7 +668,7 @@
       ],
       "publisher": "Microsoft Studios",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N1WWHGKBX3P",
@@ -693,7 +693,7 @@
       ],
       "publisher": "Microsoft Studios",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N759W6RB0J7",
@@ -818,7 +818,7 @@
       ],
       "publisher": "Xbox Game Studios",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9PL9P3QZMRBM",
@@ -843,7 +843,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NF62X1QH3CM",
@@ -868,7 +868,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9PG0T8LFL7LH",
@@ -893,7 +893,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NFW7GND3WNZ",
@@ -918,7 +918,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-C24SVX28PNWM",
@@ -943,7 +943,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9P1MLQ9QR8S8",
@@ -968,7 +968,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9PFRG44XZCFJ",
@@ -993,7 +993,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9N8TRM7F6KGC",
@@ -1018,7 +1018,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NP0PC87KBTD",
@@ -1043,7 +1043,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9P0SWLC2F1XJ",
@@ -1068,7 +1068,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": true,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NFHQ2719J83",
@@ -1093,31 +1093,6 @@
       ],
       "publisher": "Xbox Game Studios",
       "playAnywhere": true,
-      "isNew": true
-    },
-    {
-      "id": "xboxpc-9PNX7LQ1SB8D",
-      "storeId": "9PNX7LQ1SB8D",
-      "name": "South of Midnight Weaver's Edition",
-      "platform": "Xbox PC",
-      "kind": "bundle",
-      "priceCurrent": 95999,
-      "pricePrevious": 119999,
-      "discountPercent": 20,
-      "currency": "COP",
-      "priceCurrentLabel": "$ 95.999",
-      "pricePreviousLabel": "$ 119.999",
-      "dealEndsAt": null,
-      "dealEndsAtBogota": null,
-      "url": "https://www.microsoft.com/store/productId/9PNX7LQ1SB8D?rtc=1",
-      "image": "//store-images.s-microsoft.com/image/apps.31103.14340290650177747.42141862-81a6-46e4-b449-e41f0e794821.fea196c0-c0b1-4a73-b33a-8c9107bc1e87",
-      "confirmed": true,
-      "sources": [
-        "ms-display-catalog",
-        "ms-store-search"
-      ],
-      "publisher": "Xbox Game Studios",
-      "playAnywhere": true,
       "isNew": false
     },
     {
@@ -1132,8 +1107,8 @@
       "currency": "COP",
       "priceCurrentLabel": "$ 187.920",
       "pricePreviousLabel": "$ 234.900",
-      "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-      "dealEndsAtBogota": "2026-12-16 14:59",
+      "dealEndsAt": "2026-12-09T23:59:59.0000000Z",
+      "dealEndsAtBogota": "2026-12-09 18:59",
       "url": "https://www.microsoft.com/store/productId/9PLSBTJB87Q7?rtc=1",
       "image": "//store-images.s-microsoft.com/image/apps.46821.14307168999728048.1152921504738970858.d4f2c0a6-7d8b-4924-a973-4b6991eab64b",
       "confirmed": true,
