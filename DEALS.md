@@ -1,6 +1,6 @@
-# Ofertas — 2026-12-04 17:18 (Bogotá)
+# Ofertas — 2026-12-05 17:08 (Bogotá)
 
-Última actualización: **2026-12-04 17:18** (America/Bogota).
+Última actualización: **2026-12-05 17:08** (America/Bogota).
 Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Halo: The Master Chief Collection
@@ -26,7 +26,7 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Forza Motorsport Standard Edition** (Xbox PC, bundle) — $ 135.960 ~~$ 339.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9PLKVSWR299F?rtc=1)
 - **Forza Motorsport Deluxe Edition** (Xbox PC, bundle) — $ 167.960 ~~$ 419.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9PN4DRJDLZT7?rtc=1)
 - **Forza Motorsport Premium Add-Ons Bundle** (Xbox PC, bundle) — $ 71.960 ~~$ 179.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9N5MZM3J3LCQ?rtc=1)
-- 🆕 **Fallout 4: Vault-Tec Workshop** (Xbox PC, base) — $ 7.560 ~~$ 18.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/BNTNDKMWBR9Q?rtc=1)
+- **Fallout 4: Vault-Tec Workshop** (Xbox PC, base) — $ 7.560 ~~$ 18.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/BNTNDKMWBR9Q?rtc=1)
 - **Fallout 4: Wasteland Workshop** (Xbox PC, base) — $ 7.560 ~~$ 18.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/C3KQD0QJ215R?rtc=1)
 - **Microsoft Flight Simulator 2024 - Standard Edition** (Xbox PC, bundle) — $ 195.930 ~~$ 279.900~~ (−30%) · [Ver oferta](https://www.microsoft.com/store/productId/9P2VGCTBMM52?rtc=1)
 - **Microsoft Flight Simulator 2024 - Aviator Edition** (Xbox PC, bundle) — $ 531.860 ~~$ 759.800~~ (−30%) · [Ver oferta](https://www.microsoft.com/store/productId/9NV2Q5P1L5CC?rtc=1)
@@ -64,14 +64,14 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Minecraft Dungeons paquete de DLC definitivo - Windows 10** (Xbox PC, dlc) — $ 54.810 ~~$ 60.900~~ (−10%) · [Ver oferta](https://www.microsoft.com/store/productId/9N5KX36SQJ9Q?rtc=1)
 
 ## SteamVR
-- 🆕 **Half-Life: Alyx** (SteamVR, base) — COL$ 33.750 ~~COL$ 134.999~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/546560/)
-- 🆕 **SUPERHOT VR** (SteamVR, base) — COL$ 19.999 ~~COL$ 49.999~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/617830/)
-- 🆕 **Pistol Whip** (SteamVR, base) — COL$ 28.000 ~~COL$ 70.000~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1079800/)
-- 🆕 **The Light Brigade: Definitive Edition** (SteamVR, base) — COL$ 23.520 ~~COL$ 58.800~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1579880/)
-- 🆕 **Until You Fall** (SteamVR, base) — COL$ 26.550 ~~COL$ 59.000~~ (−55%) · [Ver oferta](https://store.steampowered.com/app/858260/)
-- 🆕 **Into the Radius VR** (SteamVR, base) — COL$ 35.000 ~~COL$ 70.000~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/1012790/)
-- 🆕 **Ghosts of Tabor** (SteamVR, base) — COL$ 51.870 ~~COL$ 79.800~~ (−35%) · [Ver oferta](https://store.steampowered.com/app/1957780/)
-- 🆕 **Into the Radius 2** (SteamVR, base) — COL$ 60.200 ~~COL$ 86.000~~ (−30%) · [Ver oferta](https://store.steampowered.com/app/2307350/)
+- **Half-Life: Alyx** (SteamVR, base) — COL$ 33.750 ~~COL$ 134.999~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/546560/)
+- **SUPERHOT VR** (SteamVR, base) — COL$ 19.999 ~~COL$ 49.999~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/617830/)
+- **Pistol Whip** (SteamVR, base) — COL$ 28.000 ~~COL$ 70.000~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1079800/)
+- **The Light Brigade: Definitive Edition** (SteamVR, base) — COL$ 23.520 ~~COL$ 58.800~~ (−60%) · [Ver oferta](https://store.steampowered.com/app/1579880/)
+- **Until You Fall** (SteamVR, base) — COL$ 26.550 ~~COL$ 59.000~~ (−55%) · [Ver oferta](https://store.steampowered.com/app/858260/)
+- **Into the Radius VR** (SteamVR, base) — COL$ 35.000 ~~COL$ 70.000~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/1012790/)
+- **Ghosts of Tabor** (SteamVR, base) — COL$ 51.870 ~~COL$ 79.800~~ (−35%) · [Ver oferta](https://store.steampowered.com/app/1957780/)
+- **Into the Radius 2** (SteamVR, base) — COL$ 60.200 ~~COL$ 86.000~~ (−30%) · [Ver oferta](https://store.steampowered.com/app/2307350/)
 
 ## Meta Quest Store
 - Sin ofertas hoy

@@ -13,8 +13,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-04T22:18:09.611Z",
-  "updatedAtBogota": "2026-12-04 17:18",
+  "updatedAt": "2026-12-05T22:08:20.833Z",
+  "updatedAtBogota": "2026-12-05 17:08",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -41,7 +41,7 @@
         "steam-appdetails"
       ],
       "publisher": "Valve",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-617830",
@@ -65,7 +65,7 @@
         "steam-appdetails"
       ],
       "publisher": "SUPERHOT Team",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-1079800",
@@ -89,7 +89,7 @@
         "steam-appdetails"
       ],
       "publisher": "Cloudhead Games Ltd.",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-1579880",
@@ -113,7 +113,7 @@
         "steam-appdetails"
       ],
       "publisher": "Funktronic Labs",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-858260",
@@ -137,7 +137,7 @@
         "steam-appdetails"
       ],
       "publisher": "Schell Games",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-1012790",
@@ -161,7 +161,7 @@
         "steam-appdetails"
       ],
       "publisher": "CM IMMERSIVE",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-1957780",
@@ -185,7 +185,7 @@
         "steam-appdetails"
       ],
       "publisher": "Neem Interactive",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-2307350",
@@ -209,7 +209,7 @@
         "steam-appdetails"
       ],
       "publisher": "CM IMMERSIVE",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
