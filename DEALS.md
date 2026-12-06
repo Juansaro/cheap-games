@@ -1,6 +1,6 @@
-# Ofertas — 2026-12-05 17:08 (Bogotá)
+# Ofertas — 2026-12-06 17:13 (Bogotá)
 
-Última actualización: **2026-12-05 17:08** (America/Bogota).
+Última actualización: **2026-12-06 17:13** (America/Bogota).
 Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Halo: The Master Chief Collection
