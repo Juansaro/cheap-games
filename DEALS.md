@@ -1,6 +1,6 @@
-# Ofertas — 2026-12-06 17:13 (Bogotá)
+# Ofertas — 2026-12-07 22:56 (Bogotá)
 
-Última actualización: **2026-12-06 17:13** (America/Bogota).
+Última actualización: **2026-12-07 22:56** (America/Bogota).
 Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Halo: The Master Chief Collection
@@ -8,7 +8,7 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Steam
 - **Fallout 76** (Steam PC, base) — COL$ 25.780 ~~COL$ 128.900~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/1151340/)
-- **Contrast** (Steam PC, base) — COL$ 11.750 ~~COL$ 23.500~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/224460/)
+- 🆕 **Contrast** (Steam PC, base) — COL$ 16.000 ~~COL$ 32.000~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/224460/)
 
 ## Microsoft Store / Xbox PC
 - **Fallout 76 (PC)** (Xbox PC, base) — $ 29.980 ~~$ 149.900~~ (−80%) · [Ver oferta](https://www.microsoft.com/store/productId/9NKGNMNK3K3Z?rtc=1)

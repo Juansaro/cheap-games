@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-06T22:13:38.744Z",
-  "updatedAtBogota": "2026-12-06 17:13",
+  "updatedAt": "2026-12-08T03:56:20.333Z",
+  "updatedAtBogota": "2026-12-07 22:56",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": {
@@ -75,12 +75,12 @@
       "name": "Contrast",
       "platform": "Steam PC",
       "kind": "base",
-      "priceCurrent": 11750,
-      "pricePrevious": 23500,
+      "priceCurrent": 16000,
+      "pricePrevious": 32000,
       "discountPercent": 50,
       "currency": "COP",
-      "priceCurrentLabel": "COL$ 11.750",
-      "pricePreviousLabel": "COL$ 23.500",
+      "priceCurrentLabel": "COL$ 16.000",
+      "pricePreviousLabel": "COL$ 32.000",
       "dealEndsAt": null,
       "dealEndsAtBogota": null,
       "url": "https://store.steampowered.com/app/224460/",
@@ -92,7 +92,7 @@
         "steam-watchlist"
       ],
       "publisher": "Compulsion Games",
-      "isNew": false
+      "isNew": true
     }
   ]
 }
