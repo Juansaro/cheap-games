@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-07 22:56",
+  "generatedAt": "2026-12-08 20:06",
   "deals": [
     {
-      "id": "steam-224460",
-      "storeId": "224460",
-      "name": "Contrast",
+      "id": "steam-320240",
+      "storeId": "320240",
+      "name": "We Happy Few",
       "platform": "Steam PC",
       "kind": "base",
-      "priceCurrent": 16000,
-      "pricePrevious": 32000,
-      "discountPercent": 50,
+      "priceCurrent": 39975,
+      "pricePrevious": 159900,
+      "discountPercent": 75,
       "currency": "COP",
-      "priceCurrentLabel": "COL$ 16.000",
-      "pricePreviousLabel": "COL$ 32.000",
+      "priceCurrentLabel": "COL$ 39.975",
+      "pricePreviousLabel": "COL$ 159.900",
       "dealEndsAt": null,
       "dealEndsAtBogota": null,
-      "url": "https://store.steampowered.com/app/224460/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224460/header.jpg?t=1791208946",
+      "url": "https://store.steampowered.com/app/320240/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320240/header.jpg?t=1791208909",
       "confirmed": true,
       "sources": [
         "steam-appdetails",
@@ -24,6 +24,31 @@
         "steam-watchlist"
       ],
       "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "xboxpc-9PNX7LQ1SB8D",
+      "storeId": "9PNX7LQ1SB8D",
+      "name": "South of Midnight Weaver's Edition",
+      "platform": "Xbox PC",
+      "kind": "bundle",
+      "priceCurrent": 95999,
+      "pricePrevious": 119999,
+      "discountPercent": 20,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 95.999",
+      "pricePreviousLabel": "$ 119.999",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://www.microsoft.com/store/productId/9PNX7LQ1SB8D?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.31103.14340290650177747.42141862-81a6-46e4-b449-e41f0e794821.fea196c0-c0b1-4a73-b33a-8c9107bc1e87",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Xbox Game Studios",
+      "playAnywhere": true,
       "isNew": true
     }
   ]

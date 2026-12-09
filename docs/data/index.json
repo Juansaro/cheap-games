@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T03:56:20.333Z",
-  "updatedAtBogota": "2026-12-07 22:56",
-  "updatedAtDate": "2026-12-07",
+  "updatedAt": "2026-12-09T01:06:55.486Z",
+  "updatedAtBogota": "2026-12-08 20:06",
+  "updatedAtDate": "2026-12-08",
   "timezone": "America/Bogota",
-  "liveDealCount": 61,
+  "liveDealCount": 63,
   "stores": [
     {
       "id": "steam",
@@ -19,7 +19,7 @@
       "blurb": "Ofertas oficiales de Steam. Windows y Linux (nativo o Proton). Sin keys de terceros.",
       "reason": null,
       "href": "./store.html#steam",
-      "dealCount": 2,
+      "dealCount": 3,
       "spotlightLabel": "COL$ 159.900"
     },
     {
@@ -36,7 +36,7 @@
       "blurb": "Microsoft Store y Xbox app para Windows. Play Anywhere si el SKU es de PC.",
       "reason": null,
       "href": "./store.html#xbox",
-      "dealCount": 51,
+      "dealCount": 52,
       "spotlightLabel": null
     },
     {
