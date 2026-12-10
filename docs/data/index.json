@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T01:06:55.486Z",
-  "updatedAtBogota": "2026-12-08 20:06",
-  "updatedAtDate": "2026-12-08",
+  "updatedAt": "2026-12-10T05:25:28.319Z",
+  "updatedAtBogota": "2026-12-10 00:25",
+  "updatedAtDate": "2026-12-10",
   "timezone": "America/Bogota",
-  "liveDealCount": 63,
+  "liveDealCount": 77,
   "stores": [
     {
       "id": "steam",
@@ -19,7 +19,7 @@
       "blurb": "Ofertas oficiales de Steam. Windows y Linux (nativo o Proton). Sin keys de terceros.",
       "reason": null,
       "href": "./store.html#steam",
-      "dealCount": 3,
+      "dealCount": 11,
       "spotlightLabel": "COL$ 159.900"
     },
     {
@@ -36,7 +36,7 @@
       "blurb": "Microsoft Store y Xbox app para Windows. Play Anywhere si el SKU es de PC.",
       "reason": null,
       "href": "./store.html#xbox",
-      "dealCount": 52,
+      "dealCount": 66,
       "spotlightLabel": null
     },
     {
@@ -52,7 +52,7 @@
       "blurb": "Ofertas verificadas en SteamVR. Equivalentes PC de títulos Quest cuando existen.",
       "reason": null,
       "href": "./store.html#steamvr",
-      "dealCount": 8,
+      "dealCount": 0,
       "spotlightLabel": null
     },
     {

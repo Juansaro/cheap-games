@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-09T01:06:55.486Z",
-  "updatedAtBogota": "2026-12-08 20:06",
+  "updatedAt": "2026-12-10T05:25:28.319Z",
+  "updatedAtBogota": "2026-12-10 00:25",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": {
@@ -92,7 +92,7 @@
         "steam-watchlist"
       ],
       "publisher": "Compulsion Games",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "steam-224460",
@@ -118,6 +118,206 @@
       ],
       "publisher": "Compulsion Games",
       "isNew": false
+    },
+    {
+      "id": "steam-1024770",
+      "storeId": "1024770",
+      "name": "We Happy Few - We All Fall Down",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 12715,
+      "pricePrevious": 25430,
+      "discountPercent": 50,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 12.715",
+      "pricePreviousLabel": "COL$ 25.430",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/1024770/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-974570",
+      "storeId": "974570",
+      "name": "We Happy Few - Roger & James in They Came From Below",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 12715,
+      "pricePrevious": 25430,
+      "discountPercent": 50,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 12.715",
+      "pricePreviousLabel": "COL$ 25.430",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/974570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-974580",
+      "storeId": "974580",
+      "name": "We Happy Few - Lightbearer",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 12715,
+      "pricePrevious": 25430,
+      "discountPercent": 50,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 12.715",
+      "pricePreviousLabel": "COL$ 25.430",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/974580/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-919000",
+      "storeId": "919000",
+      "name": "We Happy Few - Season Pass",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 34490,
+      "pricePrevious": 68981,
+      "discountPercent": 50,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 34.490",
+      "pricePreviousLabel": "COL$ 68.981",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/919000/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/919000/header.jpg?t=1786471467",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-1934570",
+      "storeId": "1934570",
+      "name": "South of Midnight",
+      "platform": "Steam PC",
+      "kind": "base",
+      "priceCurrent": 62999,
+      "pricePrevious": 89999,
+      "discountPercent": 30,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 62.999",
+      "pricePreviousLabel": "COL$ 89.999",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/1934570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/56f64e713504dd2558077d038eb7470c8689a559/header.jpg?t=1791208700",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-3558810",
+      "storeId": "3558810",
+      "name": "South of Midnight Original Soundtrack",
+      "platform": "Steam PC",
+      "kind": "base",
+      "priceCurrent": 26324,
+      "pricePrevious": 35099,
+      "discountPercent": 25,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 26.324",
+      "pricePreviousLabel": "COL$ 35.099",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/3558810/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558810/b3c9f415d0830341f8046d7495b46b06d185adb4/header.jpg?t=1743008463",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Xbox Game Studios",
+      "isNew": true
+    },
+    {
+      "id": "steam-3558820",
+      "storeId": "3558820",
+      "name": "South of Midnight - Digital Extras",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 26324,
+      "pricePrevious": 35099,
+      "discountPercent": 25,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 26.324",
+      "pricePreviousLabel": "COL$ 35.099",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/3558820/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3558820/76a5b366a582e33868739a559fb437e2b08a6b80/header.jpg?t=1786471555",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": true
+    },
+    {
+      "id": "steam-1158670",
+      "storeId": "1158670",
+      "name": "Fallout 76: Atoms",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 12720,
+      "pricePrevious": 15900,
+      "discountPercent": 20,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 12.720",
+      "pricePreviousLabel": "COL$ 15.900",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/1158670/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158670/header.jpg?t=1772203767",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Bethesda Softworks",
+      "isNew": true
     }
   ]
 }
