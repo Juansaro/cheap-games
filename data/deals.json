@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T05:25:28.319Z",
-  "updatedAtBogota": "2026-12-10 00:25",
-  "updatedAtDate": "2026-12-10",
+  "updatedAt": "2026-12-11T07:26:07.056Z",
+  "updatedAtBogota": "2026-12-11 02:26",
+  "updatedAtDate": "2026-12-11",
   "timezone": "America/Bogota",
   "currencyPreference": "COP",
   "notes": [
@@ -87,6 +87,31 @@
           "isNew": false
         },
         {
+          "id": "steam-974580",
+          "storeId": "974580",
+          "name": "We Happy Few - Lightbearer",
+          "platform": "Steam PC",
+          "kind": "dlc",
+          "priceCurrent": 12715,
+          "pricePrevious": 25430,
+          "discountPercent": 50,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.715",
+          "pricePreviousLabel": "COL$ 25.430",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/974580/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Compulsion Games",
+          "isNew": false
+        },
+        {
           "id": "steam-1024770",
           "storeId": "1024770",
           "name": "We Happy Few - We All Fall Down",
@@ -109,7 +134,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-974570",
@@ -134,32 +159,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
-        },
-        {
-          "id": "steam-974580",
-          "storeId": "974580",
-          "name": "We Happy Few - Lightbearer",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 12715,
-          "pricePrevious": 25430,
-          "discountPercent": 50,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.715",
-          "pricePreviousLabel": "COL$ 25.430",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974580/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-919000",
@@ -184,7 +184,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-1934570",
@@ -209,7 +209,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-3558810",
@@ -234,7 +234,7 @@
             "steam-watchlist"
           ],
           "publisher": "Xbox Game Studios",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-3558820",
@@ -259,7 +259,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-1158670",
@@ -284,7 +284,7 @@
             "steam-watchlist"
           ],
           "publisher": "Bethesda Softworks",
-          "isNew": true
+          "isNew": false
         }
       ],
       "spotlight": {
@@ -363,7 +363,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N9WZT3PJ27W",
@@ -388,7 +388,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P6VZCRGXFMX",
@@ -413,7 +413,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NF83PRZK6K3",
@@ -438,7 +438,7 @@
           ],
           "publisher": "Xbox Game Studios ",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH5WLR0",
@@ -463,7 +463,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH515BD",
@@ -488,7 +488,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9PLSBTJB87Q7",
@@ -513,7 +513,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N8CD0XZKLP4",
@@ -538,7 +538,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH1Z6FB",
@@ -563,7 +563,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NR7XDNVP5SW",
@@ -588,7 +588,7 @@
           ],
           "publisher": "Xbox Game Studios ",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NP1P1WFS0LB",
@@ -613,7 +613,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NGKMPB3S10P",
@@ -663,7 +663,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9MWNNM41MB6D",
@@ -688,7 +688,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9PMQDM08SNK9",
@@ -1088,7 +1088,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P2VGCTBMM52",
@@ -1263,7 +1263,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N4XW3N02MNJ",
@@ -1363,7 +1363,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N759W6RB0J7",
@@ -1541,31 +1541,6 @@
           "isNew": false
         },
         {
-          "id": "xboxpc-9PG0T8LFL7LH",
-          "storeId": "9PG0T8LFL7LH",
-          "name": "The Elder Scrolls IV: Oblivion Remastered - Deluxe Edition Upgrade",
-          "platform": "Xbox PC",
-          "kind": "bundle",
-          "priceCurrent": 32720,
-          "pricePrevious": 40900,
-          "discountPercent": 20,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 32.720",
-          "pricePreviousLabel": "$ 40.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/9PG0T8LFL7LH?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.47556.14194863827211296.8ece0823-63c3-48de-9e5e-327bdd6a2f6f.0a337eb5-117f-4845-8414-fbc01b4c93f4",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Bethesda Softworks",
-          "playAnywhere": true,
-          "isNew": false
-        },
-        {
           "id": "xboxpc-9NFW7GND3WNZ",
           "storeId": "9NFW7GND3WNZ",
           "name": "The Elder Scrolls V: Skyrim Anniversary Edition (PC)",
@@ -1588,31 +1563,6 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": false
-        },
-        {
-          "id": "xboxpc-C24SVX28PNWM",
-          "storeId": "C24SVX28PNWM",
-          "name": "Fallout 4: Game of the Year Edition",
-          "platform": "Xbox PC",
-          "kind": "bundle",
-          "priceCurrent": 127120,
-          "pricePrevious": 158900,
-          "discountPercent": 20,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 127.120",
-          "pricePreviousLabel": "$ 158.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/C24SVX28PNWM?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.43525.65812291288120258.78db0a4c-6279-4de9-b89c-0e62cd3d55c7.8c1aabc2-4501-44a1-a9db-5f0de4dcad0a",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Bethesda Softworks",
-          "playAnywhere": true,
           "isNew": false
         },
         {
@@ -1656,6 +1606,31 @@
           "dealEndsAtBogota": "2026-12-16 14:59",
           "url": "https://www.microsoft.com/store/productId/9PFRG44XZCFJ?rtc=1",
           "image": "//store-images.s-microsoft.com/image/apps.61178.14199495301608061.222a9c4b-4b6c-4b60-bd5a-27c78c53c08a.6505cf67-b346-4060-8922-a83dbf9b9d74",
+          "confirmed": true,
+          "sources": [
+            "ms-display-catalog",
+            "ms-store-search"
+          ],
+          "publisher": "Bethesda Softworks",
+          "playAnywhere": true,
+          "isNew": false
+        },
+        {
+          "id": "xboxpc-C24SVX28PNWM",
+          "storeId": "C24SVX28PNWM",
+          "name": "Fallout 4: Game of the Year Edition",
+          "platform": "Xbox PC",
+          "kind": "bundle",
+          "priceCurrent": 127120,
+          "pricePrevious": 158900,
+          "discountPercent": 20,
+          "currency": "COP",
+          "priceCurrentLabel": "$ 127.120",
+          "pricePreviousLabel": "$ 158.900",
+          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
+          "dealEndsAtBogota": "2026-12-16 14:59",
+          "url": "https://www.microsoft.com/store/productId/C24SVX28PNWM?rtc=1",
+          "image": "//store-images.s-microsoft.com/image/apps.43525.65812291288120258.78db0a4c-6279-4de9-b89c-0e62cd3d55c7.8c1aabc2-4501-44a1-a9db-5f0de4dcad0a",
           "confirmed": true,
           "sources": [
             "ms-display-catalog",
@@ -2076,7 +2051,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N9WZT3PJ27W",
@@ -2101,7 +2076,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P6VZCRGXFMX",
@@ -2126,7 +2101,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NF83PRZK6K3",
@@ -2151,7 +2126,7 @@
           ],
           "publisher": "Xbox Game Studios ",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH5WLR0",
@@ -2176,7 +2151,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH515BD",
@@ -2201,7 +2176,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9PLSBTJB87Q7",
@@ -2226,7 +2201,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N8CD0XZKLP4",
@@ -2251,7 +2226,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NBLGGH1Z6FB",
@@ -2276,7 +2251,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NR7XDNVP5SW",
@@ -2301,7 +2276,7 @@
           ],
           "publisher": "Xbox Game Studios ",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NP1P1WFS0LB",
@@ -2326,7 +2301,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NGKMPB3S10P",
@@ -2376,7 +2351,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9MWNNM41MB6D",
@@ -2401,7 +2376,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9PMQDM08SNK9",
@@ -2801,7 +2776,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P2VGCTBMM52",
@@ -2976,7 +2951,7 @@
           ],
           "publisher": "Xbox Game Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N4XW3N02MNJ",
@@ -3076,7 +3051,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9N759W6RB0J7",
@@ -3254,31 +3229,6 @@
           "isNew": false
         },
         {
-          "id": "xboxpc-9PG0T8LFL7LH",
-          "storeId": "9PG0T8LFL7LH",
-          "name": "The Elder Scrolls IV: Oblivion Remastered - Deluxe Edition Upgrade",
-          "platform": "Xbox PC",
-          "kind": "bundle",
-          "priceCurrent": 32720,
-          "pricePrevious": 40900,
-          "discountPercent": 20,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 32.720",
-          "pricePreviousLabel": "$ 40.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/9PG0T8LFL7LH?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.47556.14194863827211296.8ece0823-63c3-48de-9e5e-327bdd6a2f6f.0a337eb5-117f-4845-8414-fbc01b4c93f4",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Bethesda Softworks",
-          "playAnywhere": true,
-          "isNew": false
-        },
-        {
           "id": "xboxpc-9NFW7GND3WNZ",
           "storeId": "9NFW7GND3WNZ",
           "name": "The Elder Scrolls V: Skyrim Anniversary Edition (PC)",
@@ -3301,31 +3251,6 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": false
-        },
-        {
-          "id": "xboxpc-C24SVX28PNWM",
-          "storeId": "C24SVX28PNWM",
-          "name": "Fallout 4: Game of the Year Edition",
-          "platform": "Xbox PC",
-          "kind": "bundle",
-          "priceCurrent": 127120,
-          "pricePrevious": 158900,
-          "discountPercent": 20,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 127.120",
-          "pricePreviousLabel": "$ 158.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/C24SVX28PNWM?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.43525.65812291288120258.78db0a4c-6279-4de9-b89c-0e62cd3d55c7.8c1aabc2-4501-44a1-a9db-5f0de4dcad0a",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Bethesda Softworks",
-          "playAnywhere": true,
           "isNew": false
         },
         {
@@ -3369,6 +3294,31 @@
           "dealEndsAtBogota": "2026-12-16 14:59",
           "url": "https://www.microsoft.com/store/productId/9PFRG44XZCFJ?rtc=1",
           "image": "//store-images.s-microsoft.com/image/apps.61178.14199495301608061.222a9c4b-4b6c-4b60-bd5a-27c78c53c08a.6505cf67-b346-4060-8922-a83dbf9b9d74",
+          "confirmed": true,
+          "sources": [
+            "ms-display-catalog",
+            "ms-store-search"
+          ],
+          "publisher": "Bethesda Softworks",
+          "playAnywhere": true,
+          "isNew": false
+        },
+        {
+          "id": "xboxpc-C24SVX28PNWM",
+          "storeId": "C24SVX28PNWM",
+          "name": "Fallout 4: Game of the Year Edition",
+          "platform": "Xbox PC",
+          "kind": "bundle",
+          "priceCurrent": 127120,
+          "pricePrevious": 158900,
+          "discountPercent": 20,
+          "currency": "COP",
+          "priceCurrentLabel": "$ 127.120",
+          "pricePreviousLabel": "$ 158.900",
+          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
+          "dealEndsAtBogota": "2026-12-16 14:59",
+          "url": "https://www.microsoft.com/store/productId/C24SVX28PNWM?rtc=1",
+          "image": "//store-images.s-microsoft.com/image/apps.43525.65812291288120258.78db0a4c-6279-4de9-b89c-0e62cd3d55c7.8c1aabc2-4501-44a1-a9db-5f0de4dcad0a",
           "confirmed": true,
           "sources": [
             "ms-display-catalog",
@@ -3760,6 +3710,31 @@
           "isNew": false
         },
         {
+          "id": "steam-974580",
+          "storeId": "974580",
+          "name": "We Happy Few - Lightbearer",
+          "platform": "Steam PC",
+          "kind": "dlc",
+          "priceCurrent": 12715,
+          "pricePrevious": 25430,
+          "discountPercent": 50,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.715",
+          "pricePreviousLabel": "COL$ 25.430",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/974580/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Compulsion Games",
+          "isNew": false
+        },
+        {
           "id": "steam-1024770",
           "storeId": "1024770",
           "name": "We Happy Few - We All Fall Down",
@@ -3782,7 +3757,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-974570",
@@ -3807,32 +3782,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
-        },
-        {
-          "id": "steam-974580",
-          "storeId": "974580",
-          "name": "We Happy Few - Lightbearer",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 12715,
-          "pricePrevious": 25430,
-          "discountPercent": 50,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.715",
-          "pricePreviousLabel": "COL$ 25.430",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974580/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-919000",
@@ -3857,7 +3807,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-1934570",
@@ -3882,7 +3832,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-3558810",
@@ -3907,7 +3857,7 @@
             "steam-watchlist"
           ],
           "publisher": "Xbox Game Studios",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-3558820",
@@ -3932,7 +3882,7 @@
             "steam-watchlist"
           ],
           "publisher": "Compulsion Games",
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "steam-1158670",
@@ -3957,7 +3907,7 @@
             "steam-watchlist"
           ],
           "publisher": "Bethesda Softworks",
-          "isNew": true
+          "isNew": false
         }
       ]
     },
