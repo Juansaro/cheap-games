@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T05:25:33.960Z",
-  "updatedAtBogota": "2026-12-14 00:25",
-  "updatedAtDate": "2026-12-14",
+  "updatedAt": "2026-12-15T11:49:08.791Z",
+  "updatedAtBogota": "2026-12-15 06:49",
+  "updatedAtDate": "2026-12-15",
   "timezone": "America/Bogota",
   "currencyPreference": "COP",
   "notes": [
@@ -87,31 +87,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1024770",
-          "storeId": "1024770",
-          "name": "We Happy Few - We All Fall Down",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 12715,
-          "pricePrevious": 25430,
-          "discountPercent": 50,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.715",
-          "pricePreviousLabel": "COL$ 25.430",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1024770/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Compulsion Games",
-          "isNew": false
-        },
-        {
           "id": "steam-974580",
           "storeId": "974580",
           "name": "We Happy Few - Lightbearer",
@@ -127,6 +102,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/974580/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Compulsion Games",
+          "isNew": false
+        },
+        {
+          "id": "steam-1024770",
+          "storeId": "1024770",
+          "name": "We Happy Few - We All Fall Down",
+          "platform": "Steam PC",
+          "kind": "dlc",
+          "priceCurrent": 12715,
+          "pricePrevious": 25430,
+          "discountPercent": 50,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.715",
+          "pricePreviousLabel": "COL$ 25.430",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1024770/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -781,31 +781,6 @@
           "dealEndsAtBogota": "2026-12-16 14:59",
           "url": "https://www.microsoft.com/store/productId/9P20K049MHT5?rtc=1",
           "image": "//store-images.s-microsoft.com/image/apps.44617.14497247123206720.b7fc5081-6943-49b5-a7cf-4e45a818b0f5.7b49cb2f-cbf6-4379-a677-2943b7290d66",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Xbox Game Studios",
-          "playAnywhere": false,
-          "isNew": false
-        },
-        {
-          "id": "xboxpc-9NQMNQDS4QQL",
-          "storeId": "9NQMNQDS4QQL",
-          "name": "Age of Empires IV: El Ascenso de los Sultanes",
-          "platform": "Xbox PC",
-          "kind": "base",
-          "priceCurrent": 16065,
-          "pricePrevious": 45900,
-          "discountPercent": 65,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 16.065",
-          "pricePreviousLabel": "$ 45.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/9NQMNQDS4QQL?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.35033.13859394436838945.0f49eb73-d405-4046-a6c7-893d2b69a967.bd7105f1-a457-426d-bb59-1d7aa341ebec",
           "confirmed": true,
           "sources": [
             "ms-display-catalog",
@@ -2479,31 +2454,6 @@
           "isNew": false
         },
         {
-          "id": "xboxpc-9NQMNQDS4QQL",
-          "storeId": "9NQMNQDS4QQL",
-          "name": "Age of Empires IV: El Ascenso de los Sultanes",
-          "platform": "Xbox PC",
-          "kind": "base",
-          "priceCurrent": 16065,
-          "pricePrevious": 45900,
-          "discountPercent": 65,
-          "currency": "COP",
-          "priceCurrentLabel": "$ 16.065",
-          "pricePreviousLabel": "$ 45.900",
-          "dealEndsAt": "2026-12-16T19:59:59.0000000Z",
-          "dealEndsAtBogota": "2026-12-16 14:59",
-          "url": "https://www.microsoft.com/store/productId/9NQMNQDS4QQL?rtc=1",
-          "image": "//store-images.s-microsoft.com/image/apps.35033.13859394436838945.0f49eb73-d405-4046-a6c7-893d2b69a967.bd7105f1-a457-426d-bb59-1d7aa341ebec",
-          "confirmed": true,
-          "sources": [
-            "ms-display-catalog",
-            "ms-store-search"
-          ],
-          "publisher": "Xbox Game Studios",
-          "playAnywhere": false,
-          "isNew": false
-        },
-        {
           "id": "xboxpc-9NKX70BBCDRN",
           "storeId": "9NKX70BBCDRN",
           "name": "Forza Horizon 5: Edición Estándar",
@@ -3710,31 +3660,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1024770",
-          "storeId": "1024770",
-          "name": "We Happy Few - We All Fall Down",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 12715,
-          "pricePrevious": 25430,
-          "discountPercent": 50,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.715",
-          "pricePreviousLabel": "COL$ 25.430",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1024770/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Compulsion Games",
-          "isNew": false
-        },
-        {
           "id": "steam-974580",
           "storeId": "974580",
           "name": "We Happy Few - Lightbearer",
@@ -3750,6 +3675,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/974580/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Compulsion Games",
+          "isNew": false
+        },
+        {
+          "id": "steam-1024770",
+          "storeId": "1024770",
+          "name": "We Happy Few - We All Fall Down",
+          "platform": "Steam PC",
+          "kind": "dlc",
+          "priceCurrent": 12715,
+          "pricePrevious": 25430,
+          "discountPercent": 50,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.715",
+          "pricePreviousLabel": "COL$ 25.430",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1024770/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
           "confirmed": true,
           "sources": [
             "steam-appdetails",

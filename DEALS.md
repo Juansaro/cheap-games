@@ -1,6 +1,6 @@
-# Ofertas — 2026-12-14 00:25 (Bogotá)
+# Ofertas — 2026-12-15 06:49 (Bogotá)
 
-Última actualización: **2026-12-14 00:25** (America/Bogota).
+Última actualización: **2026-12-15 06:49** (America/Bogota).
 Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 
 ## Halo: The Master Chief Collection
@@ -10,8 +10,8 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Fallout 76** (Steam PC, base) — COL$ 25.780 ~~COL$ 128.900~~ (−80%) · [Ver oferta](https://store.steampowered.com/app/1151340/)
 - **We Happy Few** (Steam PC, base) — COL$ 39.975 ~~COL$ 159.900~~ (−75%) · [Ver oferta](https://store.steampowered.com/app/320240/)
 - **Contrast** (Steam PC, base) — COL$ 16.000 ~~COL$ 32.000~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/224460/)
-- **We Happy Few - We All Fall Down** (Steam PC, dlc) — COL$ 12.715 ~~COL$ 25.430~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/1024770/)
 - **We Happy Few - Lightbearer** (Steam PC, dlc) — COL$ 12.715 ~~COL$ 25.430~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/974580/)
+- **We Happy Few - We All Fall Down** (Steam PC, dlc) — COL$ 12.715 ~~COL$ 25.430~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/1024770/)
 - **We Happy Few - Roger & James in They Came From Below** (Steam PC, dlc) — COL$ 12.715 ~~COL$ 25.430~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/974570/)
 - **We Happy Few - Season Pass** (Steam PC, dlc) — COL$ 34.490 ~~COL$ 68.981~~ (−50%) · [Ver oferta](https://store.steampowered.com/app/919000/)
 - **South of Midnight** (Steam PC, base) — COL$ 62.999 ~~COL$ 89.999~~ (−30%) · [Ver oferta](https://store.steampowered.com/app/1934570/)
@@ -39,7 +39,6 @@ Solo precios verificados. Si una ficha no se pudo confirmar, no aparece.
 - **Microsoft Flight Simulator (2020) Premium Deluxe 40th Anniversary Edition** (Xbox PC, bundle) — $ 143.465 ~~$ 409.900~~ (−65%) · [Ver oferta](https://www.microsoft.com/store/productId/9PJ15D3RDXMV?rtc=1)
 - **Microsoft Flight Simulator (2020) Deluxe 40th Anniversary Edition** (Xbox PC, bundle) — $ 122.465 ~~$ 349.900~~ (−65%) · [Ver oferta](https://www.microsoft.com/store/productId/9NH8N0M7CWLN?rtc=1)
 - **Age of Empires IV: Knights of Cross and Rose** (Xbox PC, base) — $ 16.065 ~~$ 45.900~~ (−65%) · [Ver oferta](https://www.microsoft.com/store/productId/9P20K049MHT5?rtc=1)
-- **Age of Empires IV: El Ascenso de los Sultanes** (Xbox PC, base) — $ 16.065 ~~$ 45.900~~ (−65%) · [Ver oferta](https://www.microsoft.com/store/productId/9NQMNQDS4QQL?rtc=1)
 - **Forza Horizon 5: Edición Estándar** (Xbox PC, base) — $ 103.960 ~~$ 259.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9NKX70BBCDRN?rtc=1)
 - **Forza Horizon 5 Deluxe Edition** (Xbox PC, bundle) — $ 135.960 ~~$ 339.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9P1HX37NMJLT?rtc=1)
 - **Forza Horizon 5 Premium Edition** (Xbox PC, bundle) — $ 167.960 ~~$ 419.900~~ (−60%) · [Ver oferta](https://www.microsoft.com/store/productId/9MTLKM2DJMZ2?rtc=1)
