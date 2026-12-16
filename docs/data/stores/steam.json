@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-16T07:17:33.417Z",
-  "updatedAtBogota": "2026-12-16 02:17",
+  "updatedAt": "2026-12-16T22:29:50.705Z",
+  "updatedAtBogota": "2026-12-16 17:29",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": {
@@ -44,31 +44,6 @@
     "isNew": false
   },
   "deals": [
-    {
-      "id": "steam-1151340",
-      "storeId": "1151340",
-      "name": "Fallout 76",
-      "platform": "Steam PC",
-      "kind": "base",
-      "priceCurrent": 25780,
-      "pricePrevious": 128900,
-      "discountPercent": 80,
-      "currency": "COP",
-      "priceCurrentLabel": "COL$ 25.780",
-      "pricePreviousLabel": "COL$ 128.900",
-      "dealEndsAt": null,
-      "dealEndsAtBogota": null,
-      "url": "https://store.steampowered.com/app/1151340/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
-      "confirmed": true,
-      "sources": [
-        "steam-appdetails",
-        "steam-search-specials",
-        "steam-watchlist"
-      ],
-      "publisher": "Bethesda Softworks",
-      "isNew": false
-    },
     {
       "id": "steam-320240",
       "storeId": "320240",
@@ -120,31 +95,6 @@
       "isNew": false
     },
     {
-      "id": "steam-974570",
-      "storeId": "974570",
-      "name": "We Happy Few - Roger & James in They Came From Below",
-      "platform": "Steam PC",
-      "kind": "dlc",
-      "priceCurrent": 12715,
-      "pricePrevious": 25430,
-      "discountPercent": 50,
-      "currency": "COP",
-      "priceCurrentLabel": "COL$ 12.715",
-      "pricePreviousLabel": "COL$ 25.430",
-      "dealEndsAt": null,
-      "dealEndsAtBogota": null,
-      "url": "https://store.steampowered.com/app/974570/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
-      "confirmed": true,
-      "sources": [
-        "steam-appdetails",
-        "steam-search-specials",
-        "steam-watchlist"
-      ],
-      "publisher": "Compulsion Games",
-      "isNew": false
-    },
-    {
       "id": "steam-1024770",
       "storeId": "1024770",
       "name": "We Happy Few - We All Fall Down",
@@ -160,6 +110,31 @@
       "dealEndsAtBogota": null,
       "url": "https://store.steampowered.com/app/1024770/",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1024770/header.jpg?t=1786471328",
+      "confirmed": true,
+      "sources": [
+        "steam-appdetails",
+        "steam-search-specials",
+        "steam-watchlist"
+      ],
+      "publisher": "Compulsion Games",
+      "isNew": false
+    },
+    {
+      "id": "steam-974570",
+      "storeId": "974570",
+      "name": "We Happy Few - Roger & James in They Came From Below",
+      "platform": "Steam PC",
+      "kind": "dlc",
+      "priceCurrent": 12715,
+      "pricePrevious": 25430,
+      "discountPercent": 50,
+      "currency": "COP",
+      "priceCurrentLabel": "COL$ 12.715",
+      "pricePreviousLabel": "COL$ 25.430",
+      "dealEndsAt": null,
+      "dealEndsAtBogota": null,
+      "url": "https://store.steampowered.com/app/974570/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
       "confirmed": true,
       "sources": [
         "steam-appdetails",
@@ -292,31 +267,6 @@
         "steam-watchlist"
       ],
       "publisher": "Compulsion Games",
-      "isNew": false
-    },
-    {
-      "id": "steam-1158670",
-      "storeId": "1158670",
-      "name": "Fallout 76: Atoms",
-      "platform": "Steam PC",
-      "kind": "dlc",
-      "priceCurrent": 12720,
-      "pricePrevious": 15900,
-      "discountPercent": 20,
-      "currency": "COP",
-      "priceCurrentLabel": "COL$ 12.720",
-      "pricePreviousLabel": "COL$ 15.900",
-      "dealEndsAt": null,
-      "dealEndsAtBogota": null,
-      "url": "https://store.steampowered.com/app/1158670/",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158670/header.jpg?t=1772203767",
-      "confirmed": true,
-      "sources": [
-        "steam-appdetails",
-        "steam-search-specials",
-        "steam-watchlist"
-      ],
-      "publisher": "Bethesda Softworks",
       "isNew": false
     }
   ]
