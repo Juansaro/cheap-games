@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T11:49:08.791Z",
-  "updatedAtBogota": "2026-12-15 06:49",
-  "updatedAtDate": "2026-12-15",
+  "updatedAt": "2026-12-16T07:17:33.417Z",
+  "updatedAtBogota": "2026-12-16 02:17",
+  "updatedAtDate": "2026-12-16",
   "timezone": "America/Bogota",
   "currencyPreference": "COP",
   "notes": [
@@ -87,9 +87,9 @@
           "isNew": false
         },
         {
-          "id": "steam-974580",
-          "storeId": "974580",
-          "name": "We Happy Few - Lightbearer",
+          "id": "steam-974570",
+          "storeId": "974570",
+          "name": "We Happy Few - Roger & James in They Came From Below",
           "platform": "Steam PC",
           "kind": "dlc",
           "priceCurrent": 12715,
@@ -100,8 +100,8 @@
           "pricePreviousLabel": "COL$ 25.430",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974580/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "url": "https://store.steampowered.com/app/974570/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -137,9 +137,9 @@
           "isNew": false
         },
         {
-          "id": "steam-974570",
-          "storeId": "974570",
-          "name": "We Happy Few - Roger & James in They Came From Below",
+          "id": "steam-974580",
+          "storeId": "974580",
+          "name": "We Happy Few - Lightbearer",
           "platform": "Steam PC",
           "kind": "dlc",
           "priceCurrent": 12715,
@@ -150,8 +150,8 @@
           "pricePreviousLabel": "COL$ 25.430",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974570/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
+          "url": "https://store.steampowered.com/app/974580/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -3660,9 +3660,9 @@
           "isNew": false
         },
         {
-          "id": "steam-974580",
-          "storeId": "974580",
-          "name": "We Happy Few - Lightbearer",
+          "id": "steam-974570",
+          "storeId": "974570",
+          "name": "We Happy Few - Roger & James in They Came From Below",
           "platform": "Steam PC",
           "kind": "dlc",
           "priceCurrent": 12715,
@@ -3673,8 +3673,8 @@
           "pricePreviousLabel": "COL$ 25.430",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974580/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
+          "url": "https://store.steampowered.com/app/974570/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -3710,9 +3710,9 @@
           "isNew": false
         },
         {
-          "id": "steam-974570",
-          "storeId": "974570",
-          "name": "We Happy Few - Roger & James in They Came From Below",
+          "id": "steam-974580",
+          "storeId": "974580",
+          "name": "We Happy Few - Lightbearer",
           "platform": "Steam PC",
           "kind": "dlc",
           "priceCurrent": 12715,
@@ -3723,8 +3723,8 @@
           "pricePreviousLabel": "COL$ 25.430",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/974570/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974570/header.jpg?t=1786471405",
+          "url": "https://store.steampowered.com/app/974580/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/974580/header.jpg?t=1786471484",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
