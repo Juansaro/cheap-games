@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T19:26:54.159Z",
-  "updatedAtBogota": "2026-12-18 14:26",
-  "updatedAtDate": "2026-12-18",
+  "updatedAt": "2026-12-19T19:02:43.527Z",
+  "updatedAtBogota": "2026-12-19 14:02",
+  "updatedAtDate": "2026-12-19",
   "timezone": "America/Bogota",
   "currencyPreference": "COP",
   "notes": [
@@ -737,31 +737,6 @@
           "isNew": false
         },
         {
-          "id": "steam-474960",
-          "storeId": "474960",
-          "name": "Quantum Break",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 18750,
-          "pricePrevious": 75000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 18.750",
-          "pricePreviousLabel": "COL$ 75.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/474960/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": false
-        },
-        {
           "id": "steam-560130",
           "storeId": "560130",
           "name": "Pillars of Eternity II: Deadfire",
@@ -784,31 +759,6 @@
             "steam-watchlist"
           ],
           "publisher": "Versus Evil",
-          "isNew": false
-        },
-        {
-          "id": "steam-414340",
-          "storeId": "414340",
-          "name": "Hellblade: Senua's Sacrifice",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 24975,
-          "pricePrevious": 99900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 24.975",
-          "pricePreviousLabel": "COL$ 99.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/414340/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg?t=1776350290",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Ninja Theory",
           "isNew": false
         },
         {
@@ -887,6 +837,56 @@
           "isNew": false
         },
         {
+          "id": "steam-414340",
+          "storeId": "414340",
+          "name": "Hellblade: Senua's Sacrifice",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 24975,
+          "pricePrevious": 99900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 24.975",
+          "pricePreviousLabel": "COL$ 99.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/414340/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg?t=1776350290",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Ninja Theory",
+          "isNew": false
+        },
+        {
+          "id": "steam-474960",
+          "storeId": "474960",
+          "name": "Quantum Break",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 18750,
+          "pricePrevious": 75000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 18.750",
+          "pricePreviousLabel": "COL$ 75.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/474960/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": false
+        },
+        {
           "id": "steam-847370",
           "storeId": "847370",
           "name": "Sunset Overdrive",
@@ -912,31 +912,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1184050",
-          "storeId": "1184050",
-          "name": "Gears Tactics",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 32475,
-          "pricePrevious": 129900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 32.475",
-          "pricePreviousLabel": "COL$ 129.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1184050/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/header.jpg?t=1694616448",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": true
-        },
-        {
           "id": "steam-287450",
           "storeId": "287450",
           "name": "Rise of Nations: Extended Edition",
@@ -952,6 +927,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/287450/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287450/header.jpg?t=1564604770",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": false
+        },
+        {
+          "id": "steam-1184050",
+          "storeId": "1184050",
+          "name": "Gears Tactics",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 32475,
+          "pricePrevious": 129900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 32.475",
+          "pricePreviousLabel": "COL$ 129.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1184050/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/header.jpg?t=1694616448",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1112,31 +1112,6 @@
           "isNew": false
         },
         {
-          "id": "steam-268050",
-          "storeId": "268050",
-          "name": "The Evil Within",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 14975,
-          "pricePrevious": 59900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 14.975",
-          "pricePreviousLabel": "COL$ 59.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/268050/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
           "id": "steam-205100",
           "storeId": "205100",
           "name": "Dishonored",
@@ -1177,6 +1152,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/22320/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/header.jpg?t=1760029380",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-268050",
+          "storeId": "268050",
+          "name": "The Evil Within",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 14975,
+          "pricePrevious": 59900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 14.975",
+          "pricePreviousLabel": "COL$ 59.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/268050/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1252,56 +1252,6 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/38420/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38420/header.jpg?t=1572025647",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
-          "id": "steam-38400",
-          "storeId": "38400",
-          "name": "Fallout: A Post Nuclear Role Playing Game",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/38400/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/header.jpg?t=1572025441",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
-          "id": "steam-38410",
-          "storeId": "38410",
-          "name": "Fallout 2: A Post Nuclear Role Playing Game",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/38410/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38410/header.jpg?t=1572025546",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1537,6 +1487,31 @@
           "isNew": false
         },
         {
+          "id": "steam-225260",
+          "storeId": "225260",
+          "name": "Brutal Legend",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 8000,
+          "pricePrevious": 32000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 8.000",
+          "pricePreviousLabel": "COL$ 32.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/225260/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225260/5140c5a867f915d18002166c44ce02525a305ee3/header.jpg?t=1797704702",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
           "id": "steam-316790",
           "storeId": "316790",
           "name": "Grim Fandango Remastered",
@@ -1562,9 +1537,9 @@
           "isNew": false
         },
         {
-          "id": "steam-225260",
-          "storeId": "225260",
-          "name": "Brutal Legend",
+          "id": "steam-388210",
+          "storeId": "388210",
+          "name": "Day of the Tentacle Remastered",
           "platform": "Steam PC",
           "kind": "base",
           "priceCurrent": 8000,
@@ -1575,8 +1550,8 @@
           "pricePreviousLabel": "COL$ 32.000",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/225260/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225260/5140c5a867f915d18002166c44ce02525a305ee3/header.jpg?t=1797620739",
+          "url": "https://store.steampowered.com/app/388210/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1602,31 +1577,6 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/3830/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830/header.jpg?t=1793063134",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
-          "id": "steam-388210",
-          "storeId": "388210",
-          "name": "Day of the Tentacle Remastered",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 8000,
-          "pricePrevious": 32000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 8.000",
-          "pricePreviousLabel": "COL$ 32.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/388210/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1712,31 +1662,6 @@
           "isNew": false
         },
         {
-          "id": "steam-788690",
-          "storeId": "788690",
-          "name": "Psychonauts in the Rhombus of Ruin",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 7750,
-          "pricePrevious": 31000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 7.750",
-          "pricePreviousLabel": "COL$ 31.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/788690/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/788690/header.jpg?t=1793144283",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
           "id": "steam-115120",
           "storeId": "115120",
           "name": "Iron Brigade",
@@ -1752,6 +1677,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/115120/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115120/header.jpg?t=1797448047",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
+          "id": "steam-788690",
+          "storeId": "788690",
+          "name": "Psychonauts in the Rhombus of Ruin",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 7750,
+          "pricePrevious": 31000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 7.750",
+          "pricePreviousLabel": "COL$ 31.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/788690/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/788690/header.jpg?t=1793144283",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1787,31 +1737,6 @@
           "isNew": false
         },
         {
-          "id": "steam-115110",
-          "storeId": "115110",
-          "name": "Stacking",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/115110/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115110/header.jpg?t=1797448041",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
           "id": "steam-225270",
           "storeId": "225270",
           "name": "Brutal Legend Soundtrack",
@@ -1827,6 +1752,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/225270/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225270/header.jpg?t=1797448107",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
+          "id": "steam-115110",
+          "storeId": "115110",
+          "name": "Stacking",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 5875,
+          "pricePrevious": 23500,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 5.875",
+          "pricePreviousLabel": "COL$ 23.500",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/115110/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115110/header.jpg?t=1797448041",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -1987,31 +1937,6 @@
           "isNew": false
         },
         {
-          "id": "steam-272270",
-          "storeId": "272270",
-          "name": "Torment: Tides of Numenera",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 12125,
-          "pricePrevious": 48500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.125",
-          "pricePreviousLabel": "COL$ 48.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/272270/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/header.jpg?t=1776379983",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "inXile Entertainment",
-          "isNew": false
-        },
-        {
           "id": "steam-843260",
           "storeId": "843260",
           "name": "The Bard's Tale Trilogy",
@@ -2027,6 +1952,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/843260/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/header.jpg?t=1770081163",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "inXile Entertainment",
+          "isNew": false
+        },
+        {
+          "id": "steam-272270",
+          "storeId": "272270",
+          "name": "Torment: Tides of Numenera",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 12125,
+          "pricePrevious": 48500,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.125",
+          "pricePreviousLabel": "COL$ 48.500",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/272270/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/header.jpg?t=1776379983",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -2487,31 +2437,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1613280",
-          "storeId": "1613280",
-          "name": "Forza Horizon 5: Hot Wheels",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 31960,
-          "pricePrevious": 79900,
-          "discountPercent": 60,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 31.960",
-          "pricePreviousLabel": "COL$ 79.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1613280/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1613280/header.jpg?t=1703992111",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": true
-        },
-        {
           "id": "steam-2280",
           "storeId": "2280",
           "name": "DOOM + DOOM II",
@@ -2537,31 +2462,6 @@
           "isNew": false
         },
         {
-          "id": "steam-3286930",
-          "storeId": "3286930",
-          "name": "Heretic + Hexen",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 23960,
-          "pricePrevious": 59900,
-          "discountPercent": 60,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 23.960",
-          "pricePreviousLabel": "COL$ 59.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/3286930/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286930/af11a57f074bf3f1b901bb96f9ea519a0928c80c/header.jpg?t=1756918167",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
           "id": "steam-208200",
           "storeId": "208200",
           "name": "DOOM 3",
@@ -2577,6 +2477,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/208200/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/header.jpg?t=1664292843",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-3286930",
+          "storeId": "3286930",
+          "name": "Heretic + Hexen",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 23960,
+          "pricePrevious": 59900,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 23.960",
+          "pricePreviousLabel": "COL$ 59.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/3286930/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286930/af11a57f074bf3f1b901bb96f9ea519a0928c80c/header.jpg?t=1756918167",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -2652,6 +2577,56 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/1148590/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148590/header.jpg?t=1750784988",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-2320",
+          "storeId": "2320",
+          "name": "Quake II",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 12000,
+          "pricePrevious": 30000,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.000",
+          "pricePreviousLabel": "COL$ 30.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/2320/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320/header.jpg?t=1750784724",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": true
+        },
+        {
+          "id": "steam-4250650",
+          "storeId": "4250650",
+          "name": "Fallout 76: Mojave Bundle",
+          "platform": "Steam PC",
+          "kind": "bundle",
+          "priceCurrent": 47960,
+          "pricePrevious": 119900,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 47.960",
+          "pricePreviousLabel": "COL$ 119.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/4250650/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4250650/fcf8d3525b8bbd9a8c99148b2e072e23bab4edfd/header.jpg?t=1769706028",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -3437,6 +3412,31 @@
           "isNew": false
         },
         {
+          "id": "steam-1017900",
+          "storeId": "1017900",
+          "name": "Age of Empires: Definitive Edition",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 26733,
+          "pricePrevious": 39900,
+          "discountPercent": 33,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 26.733",
+          "pricePreviousLabel": "COL$ 39.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1017900/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017900/header.jpg?t=1763053714",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": true
+        },
+        {
           "id": "steam-4197940",
           "storeId": "4197940",
           "name": "Age of Mythology: Retold - Obsidian Mirror",
@@ -3932,7 +3932,7 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NKGNMNK3K3Z",
@@ -3982,7 +3982,7 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P03JGQ4S1GC",
@@ -4182,7 +4182,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NKD5GJTS6FH",
@@ -4207,7 +4207,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NX6K9HN4F4K",
@@ -6974,7 +6974,7 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NKGNMNK3K3Z",
@@ -7024,7 +7024,7 @@
           ],
           "publisher": "Bethesda Softworks",
           "playAnywhere": false,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9P03JGQ4S1GC",
@@ -7224,7 +7224,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NKD5GJTS6FH",
@@ -7249,7 +7249,7 @@
           ],
           "publisher": "Microsoft Studios",
           "playAnywhere": true,
-          "isNew": true
+          "isNew": false
         },
         {
           "id": "xboxpc-9NX6K9HN4F4K",
@@ -10108,31 +10108,6 @@
           "isNew": false
         },
         {
-          "id": "steam-474960",
-          "storeId": "474960",
-          "name": "Quantum Break",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 18750,
-          "pricePrevious": 75000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 18.750",
-          "pricePreviousLabel": "COL$ 75.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/474960/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": false
-        },
-        {
           "id": "steam-560130",
           "storeId": "560130",
           "name": "Pillars of Eternity II: Deadfire",
@@ -10155,31 +10130,6 @@
             "steam-watchlist"
           ],
           "publisher": "Versus Evil",
-          "isNew": false
-        },
-        {
-          "id": "steam-414340",
-          "storeId": "414340",
-          "name": "Hellblade: Senua's Sacrifice",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 24975,
-          "pricePrevious": 99900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 24.975",
-          "pricePreviousLabel": "COL$ 99.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/414340/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg?t=1776350290",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Ninja Theory",
           "isNew": false
         },
         {
@@ -10258,6 +10208,56 @@
           "isNew": false
         },
         {
+          "id": "steam-414340",
+          "storeId": "414340",
+          "name": "Hellblade: Senua's Sacrifice",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 24975,
+          "pricePrevious": 99900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 24.975",
+          "pricePreviousLabel": "COL$ 99.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/414340/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/414340/header.jpg?t=1776350290",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Ninja Theory",
+          "isNew": false
+        },
+        {
+          "id": "steam-474960",
+          "storeId": "474960",
+          "name": "Quantum Break",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 18750,
+          "pricePrevious": 75000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 18.750",
+          "pricePreviousLabel": "COL$ 75.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/474960/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/474960/header.jpg?t=1773351175",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": false
+        },
+        {
           "id": "steam-847370",
           "storeId": "847370",
           "name": "Sunset Overdrive",
@@ -10283,31 +10283,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1184050",
-          "storeId": "1184050",
-          "name": "Gears Tactics",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 32475,
-          "pricePrevious": 129900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 32.475",
-          "pricePreviousLabel": "COL$ 129.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1184050/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/header.jpg?t=1694616448",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": true
-        },
-        {
           "id": "steam-287450",
           "storeId": "287450",
           "name": "Rise of Nations: Extended Edition",
@@ -10323,6 +10298,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/287450/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287450/header.jpg?t=1564604770",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": false
+        },
+        {
+          "id": "steam-1184050",
+          "storeId": "1184050",
+          "name": "Gears Tactics",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 32475,
+          "pricePrevious": 129900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 32.475",
+          "pricePreviousLabel": "COL$ 129.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1184050/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184050/header.jpg?t=1694616448",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -10483,31 +10483,6 @@
           "isNew": false
         },
         {
-          "id": "steam-268050",
-          "storeId": "268050",
-          "name": "The Evil Within",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 14975,
-          "pricePrevious": 59900,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 14.975",
-          "pricePreviousLabel": "COL$ 59.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/268050/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
           "id": "steam-205100",
           "storeId": "205100",
           "name": "Dishonored",
@@ -10548,6 +10523,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/22320/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22320/header.jpg?t=1760029380",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-268050",
+          "storeId": "268050",
+          "name": "The Evil Within",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 14975,
+          "pricePrevious": 59900,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 14.975",
+          "pricePreviousLabel": "COL$ 59.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/268050/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268050/header.jpg?t=1750783780",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -10623,56 +10623,6 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/38420/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38420/header.jpg?t=1572025647",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
-          "id": "steam-38400",
-          "storeId": "38400",
-          "name": "Fallout: A Post Nuclear Role Playing Game",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/38400/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38400/header.jpg?t=1572025441",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
-          "id": "steam-38410",
-          "storeId": "38410",
-          "name": "Fallout 2: A Post Nuclear Role Playing Game",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/38410/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/38410/header.jpg?t=1572025546",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -10908,6 +10858,31 @@
           "isNew": false
         },
         {
+          "id": "steam-225260",
+          "storeId": "225260",
+          "name": "Brutal Legend",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 8000,
+          "pricePrevious": 32000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 8.000",
+          "pricePreviousLabel": "COL$ 32.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/225260/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225260/5140c5a867f915d18002166c44ce02525a305ee3/header.jpg?t=1797704702",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
           "id": "steam-316790",
           "storeId": "316790",
           "name": "Grim Fandango Remastered",
@@ -10933,9 +10908,9 @@
           "isNew": false
         },
         {
-          "id": "steam-225260",
-          "storeId": "225260",
-          "name": "Brutal Legend",
+          "id": "steam-388210",
+          "storeId": "388210",
+          "name": "Day of the Tentacle Remastered",
           "platform": "Steam PC",
           "kind": "base",
           "priceCurrent": 8000,
@@ -10946,8 +10921,8 @@
           "pricePreviousLabel": "COL$ 32.000",
           "dealEndsAt": null,
           "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/225260/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225260/5140c5a867f915d18002166c44ce02525a305ee3/header.jpg?t=1797620739",
+          "url": "https://store.steampowered.com/app/388210/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -10973,31 +10948,6 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/3830/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3830/header.jpg?t=1793063134",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
-          "id": "steam-388210",
-          "storeId": "388210",
-          "name": "Day of the Tentacle Remastered",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 8000,
-          "pricePrevious": 32000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 8.000",
-          "pricePreviousLabel": "COL$ 32.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/388210/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -11083,31 +11033,6 @@
           "isNew": false
         },
         {
-          "id": "steam-788690",
-          "storeId": "788690",
-          "name": "Psychonauts in the Rhombus of Ruin",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 7750,
-          "pricePrevious": 31000,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 7.750",
-          "pricePreviousLabel": "COL$ 31.000",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/788690/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/788690/header.jpg?t=1793144283",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
           "id": "steam-115120",
           "storeId": "115120",
           "name": "Iron Brigade",
@@ -11123,6 +11048,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/115120/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115120/header.jpg?t=1797448047",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
+          "id": "steam-788690",
+          "storeId": "788690",
+          "name": "Psychonauts in the Rhombus of Ruin",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 7750,
+          "pricePrevious": 31000,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 7.750",
+          "pricePreviousLabel": "COL$ 31.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/788690/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/788690/header.jpg?t=1793144283",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -11158,31 +11108,6 @@
           "isNew": false
         },
         {
-          "id": "steam-115110",
-          "storeId": "115110",
-          "name": "Stacking",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 5875,
-          "pricePrevious": 23500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 5.875",
-          "pricePreviousLabel": "COL$ 23.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/115110/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115110/header.jpg?t=1797448041",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Double Fine Productions",
-          "isNew": false
-        },
-        {
           "id": "steam-225270",
           "storeId": "225270",
           "name": "Brutal Legend Soundtrack",
@@ -11198,6 +11123,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/225270/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/225270/header.jpg?t=1797448107",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Double Fine Productions",
+          "isNew": false
+        },
+        {
+          "id": "steam-115110",
+          "storeId": "115110",
+          "name": "Stacking",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 5875,
+          "pricePrevious": 23500,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 5.875",
+          "pricePreviousLabel": "COL$ 23.500",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/115110/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/115110/header.jpg?t=1797448041",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -11358,31 +11308,6 @@
           "isNew": false
         },
         {
-          "id": "steam-272270",
-          "storeId": "272270",
-          "name": "Torment: Tides of Numenera",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 12125,
-          "pricePrevious": 48500,
-          "discountPercent": 75,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 12.125",
-          "pricePreviousLabel": "COL$ 48.500",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/272270/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/header.jpg?t=1776379983",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "inXile Entertainment",
-          "isNew": false
-        },
-        {
           "id": "steam-843260",
           "storeId": "843260",
           "name": "The Bard's Tale Trilogy",
@@ -11398,6 +11323,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/843260/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/843260/header.jpg?t=1770081163",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "inXile Entertainment",
+          "isNew": false
+        },
+        {
+          "id": "steam-272270",
+          "storeId": "272270",
+          "name": "Torment: Tides of Numenera",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 12125,
+          "pricePrevious": 48500,
+          "discountPercent": 75,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.125",
+          "pricePreviousLabel": "COL$ 48.500",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/272270/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/272270/header.jpg?t=1776379983",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -11858,31 +11808,6 @@
           "isNew": false
         },
         {
-          "id": "steam-1613280",
-          "storeId": "1613280",
-          "name": "Forza Horizon 5: Hot Wheels",
-          "platform": "Steam PC",
-          "kind": "dlc",
-          "priceCurrent": 31960,
-          "pricePrevious": 79900,
-          "discountPercent": 60,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 31.960",
-          "pricePreviousLabel": "COL$ 79.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/1613280/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1613280/header.jpg?t=1703992111",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Xbox Game Studios",
-          "isNew": true
-        },
-        {
           "id": "steam-2280",
           "storeId": "2280",
           "name": "DOOM + DOOM II",
@@ -11908,31 +11833,6 @@
           "isNew": false
         },
         {
-          "id": "steam-3286930",
-          "storeId": "3286930",
-          "name": "Heretic + Hexen",
-          "platform": "Steam PC",
-          "kind": "base",
-          "priceCurrent": 23960,
-          "pricePrevious": 59900,
-          "discountPercent": 60,
-          "currency": "COP",
-          "priceCurrentLabel": "COL$ 23.960",
-          "pricePreviousLabel": "COL$ 59.900",
-          "dealEndsAt": null,
-          "dealEndsAtBogota": null,
-          "url": "https://store.steampowered.com/app/3286930/",
-          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286930/af11a57f074bf3f1b901bb96f9ea519a0928c80c/header.jpg?t=1756918167",
-          "confirmed": true,
-          "sources": [
-            "steam-appdetails",
-            "steam-search-specials",
-            "steam-watchlist"
-          ],
-          "publisher": "Bethesda Softworks",
-          "isNew": false
-        },
-        {
           "id": "steam-208200",
           "storeId": "208200",
           "name": "DOOM 3",
@@ -11948,6 +11848,31 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/208200/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/208200/header.jpg?t=1664292843",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-3286930",
+          "storeId": "3286930",
+          "name": "Heretic + Hexen",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 23960,
+          "pricePrevious": 59900,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 23.960",
+          "pricePreviousLabel": "COL$ 59.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/3286930/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3286930/af11a57f074bf3f1b901bb96f9ea519a0928c80c/header.jpg?t=1756918167",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -12023,6 +11948,56 @@
           "dealEndsAtBogota": null,
           "url": "https://store.steampowered.com/app/1148590/",
           "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1148590/header.jpg?t=1750784988",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": false
+        },
+        {
+          "id": "steam-2320",
+          "storeId": "2320",
+          "name": "Quake II",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 12000,
+          "pricePrevious": 30000,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 12.000",
+          "pricePreviousLabel": "COL$ 30.000",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/2320/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2320/header.jpg?t=1750784724",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Bethesda Softworks",
+          "isNew": true
+        },
+        {
+          "id": "steam-4250650",
+          "storeId": "4250650",
+          "name": "Fallout 76: Mojave Bundle",
+          "platform": "Steam PC",
+          "kind": "bundle",
+          "priceCurrent": 47960,
+          "pricePrevious": 119900,
+          "discountPercent": 60,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 47.960",
+          "pricePreviousLabel": "COL$ 119.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/4250650/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4250650/fcf8d3525b8bbd9a8c99148b2e072e23bab4edfd/header.jpg?t=1769706028",
           "confirmed": true,
           "sources": [
             "steam-appdetails",
@@ -12806,6 +12781,31 @@
           ],
           "publisher": "Xbox Game Studios",
           "isNew": false
+        },
+        {
+          "id": "steam-1017900",
+          "storeId": "1017900",
+          "name": "Age of Empires: Definitive Edition",
+          "platform": "Steam PC",
+          "kind": "base",
+          "priceCurrent": 26733,
+          "pricePrevious": 39900,
+          "discountPercent": 33,
+          "currency": "COP",
+          "priceCurrentLabel": "COL$ 26.733",
+          "pricePreviousLabel": "COL$ 39.900",
+          "dealEndsAt": null,
+          "dealEndsAtBogota": null,
+          "url": "https://store.steampowered.com/app/1017900/",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017900/header.jpg?t=1763053714",
+          "confirmed": true,
+          "sources": [
+            "steam-appdetails",
+            "steam-search-specials",
+            "steam-watchlist"
+          ],
+          "publisher": "Xbox Game Studios",
+          "isNew": true
         },
         {
           "id": "steam-4197940",
