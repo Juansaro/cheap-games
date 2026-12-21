@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-20T19:03:09.880Z",
-  "updatedAtBogota": "2026-12-20 14:03",
+  "updatedAt": "2026-12-21T22:22:46.706Z",
+  "updatedAtBogota": "2026-12-21 17:22",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -607,8 +607,8 @@
       "currency": "COP",
       "priceCurrentLabel": "$ 32.474",
       "pricePreviousLabel": "$ 129.899",
-      "dealEndsAt": "2027-01-08T09:59:59.0000000Z",
-      "dealEndsAtBogota": "2027-01-08 04:59",
+      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2027-01-07 04:59",
       "url": "https://www.microsoft.com/store/productId/9N8CD0XZKLP4?rtc=1",
       "image": "//store-images.s-microsoft.com/image/apps.37519.14047496556148589.9fda5cef-7995-4dbb-a626-66d2ab3feb4f.c81b9aaa-f139-44ac-b9ca-0aa0dd0cbffb",
       "confirmed": true,
@@ -1986,31 +1986,6 @@
       "dealEndsAtBogota": "2027-01-07 04:59",
       "url": "https://www.microsoft.com/store/productId/9P3JTWQ3D7KH?rtc=1",
       "image": "//store-images.s-microsoft.com/image/apps.27272.14536964349136030.18eda75d-7a5e-4160-94f5-2d47359e4ef5.cf17f83a-b7aa-403a-9679-f7685dbad7fb",
-      "confirmed": true,
-      "sources": [
-        "ms-display-catalog",
-        "ms-store-search"
-      ],
-      "publisher": "Bethesda Softworks",
-      "playAnywhere": true,
-      "isNew": false
-    },
-    {
-      "id": "xboxpc-9P1W94SB1ZVN",
-      "storeId": "9P1W94SB1ZVN",
-      "name": "Indiana Jones y el Gran Círculo™: La Orden de los Gigantes",
-      "platform": "Xbox PC",
-      "kind": "base",
-      "priceCurrent": 55230,
-      "pricePrevious": 78900,
-      "discountPercent": 30,
-      "currency": "COP",
-      "priceCurrentLabel": "$ 55.230",
-      "pricePreviousLabel": "$ 78.900",
-      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
-      "dealEndsAtBogota": "2027-01-07 04:59",
-      "url": "https://www.microsoft.com/store/productId/9P1W94SB1ZVN?rtc=1",
-      "image": "//store-images.s-microsoft.com/image/apps.61128.14503474732147915.f3b03d92-f8d7-44b4-835f-f79bde6279b7.37266af2-bd7f-4ecb-a2fd-7502db18b154",
       "confirmed": true,
       "sources": [
         "ms-display-catalog",
