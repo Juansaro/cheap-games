@@ -14,12 +14,37 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-21T22:22:46.706Z",
-  "updatedAtBogota": "2026-12-21 17:22",
+  "updatedAt": "2026-12-22T20:42:34.866Z",
+  "updatedAtBogota": "2026-12-22 15:42",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
   "deals": [
+    {
+      "id": "xboxpc-9NDBKK9G0FHL",
+      "storeId": "9NDBKK9G0FHL",
+      "name": "Wolfenstein II: The New Colossus",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 19185,
+      "pricePrevious": 127900,
+      "discountPercent": 85,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 19.185",
+      "pricePreviousLabel": "$ 127.900",
+      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2027-01-07 04:59",
+      "url": "https://www.microsoft.com/store/productId/9NDBKK9G0FHL?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.16870.13962055139666078.986125ff-0b8d-449b-b456-2db23128a1e6.39d8fa0d-79c2-4691-85cb-b61ede864f59",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Bethesda Softworks",
+      "playAnywhere": false,
+      "isNew": true
+    },
     {
       "id": "xboxpc-9NKGNMNK3K3Z",
       "storeId": "9NKGNMNK3K3Z",
@@ -44,6 +69,31 @@
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
       "isNew": false
+    },
+    {
+      "id": "xboxpc-9NT0NT8JQMQN",
+      "storeId": "9NT0NT8JQMQN",
+      "name": "The Evil Within® 2 (PC)",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 29980,
+      "pricePrevious": 149900,
+      "discountPercent": 80,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 29.980",
+      "pricePreviousLabel": "$ 149.900",
+      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2027-01-07 04:59",
+      "url": "https://www.microsoft.com/store/productId/9NT0NT8JQMQN?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.39348.66902085872217864.df676289-5ef8-4c7c-8533-965928392024.f6416b31-6307-4580-b835-d86d695f532d",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Bethesda Softworks",
+      "playAnywhere": false,
+      "isNew": true
     },
     {
       "id": "xboxpc-9P03JGQ4S1GC",
