@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-22T20:42:34.866Z",
-  "updatedAtBogota": "2026-12-22 15:42",
+  "updatedAt": "2026-12-23T20:24:15.670Z",
+  "updatedAtBogota": "2026-12-23 15:24",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -43,7 +43,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NKGNMNK3K3Z",
@@ -93,7 +93,7 @@
       ],
       "publisher": "Bethesda Softworks",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9P03JGQ4S1GC",
