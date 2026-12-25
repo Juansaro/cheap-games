@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-24T20:27:37.973Z",
-  "updatedAtBogota": "2026-12-24 15:27",
+  "updatedAt": "2026-12-25T20:24:43.283Z",
+  "updatedAtBogota": "2026-12-25 15:24",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -2168,7 +2168,7 @@
       ],
       "publisher": "Xbox Game Studios",
       "playAnywhere": false,
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "xboxpc-9NJCVGS6T30K",
