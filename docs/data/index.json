@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T20:24:43.283Z",
-  "updatedAtBogota": "2026-12-25 15:24",
-  "updatedAtDate": "2026-12-25",
+  "updatedAt": "2026-12-26T19:18:00.311Z",
+  "updatedAtBogota": "2026-12-26 14:18",
+  "updatedAtDate": "2026-12-26",
   "timezone": "America/Bogota",
-  "liveDealCount": 268,
+  "liveDealCount": 267,
   "stores": [
     {
       "id": "steam",
@@ -36,7 +36,7 @@
       "blurb": "Microsoft Store y Xbox app para Windows. Play Anywhere si el SKU es de PC.",
       "reason": null,
       "href": "./store.html#xbox",
-      "dealCount": 97,
+      "dealCount": 96,
       "spotlightLabel": null
     },
     {
