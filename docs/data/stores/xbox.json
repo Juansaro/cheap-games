@@ -14,8 +14,8 @@
   "sources": [
     "official"
   ],
-  "updatedAt": "2026-12-31T21:12:52.977Z",
-  "updatedAtBogota": "2026-12-31 16:12",
+  "updatedAt": "2027-01-01T21:35:16.689Z",
+  "updatedAtBogota": "2027-01-01 16:35",
   "timezone": "America/Bogota",
   "emptyMessage": "Sin ofertas hoy",
   "spotlight": null,
@@ -121,31 +121,6 @@
       "isNew": false
     },
     {
-      "id": "xboxpc-9P6VZCRGXFMX",
-      "storeId": "9P6VZCRGXFMX",
-      "name": "Halo 3: ODST",
-      "platform": "Xbox PC",
-      "kind": "base",
-      "priceCurrent": 4975,
-      "pricePrevious": 19900,
-      "discountPercent": 75,
-      "currency": "COP",
-      "priceCurrentLabel": "$ 4.975",
-      "pricePreviousLabel": "$ 19.900",
-      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
-      "dealEndsAtBogota": "2027-01-07 04:59",
-      "url": "https://www.microsoft.com/store/productId/9P6VZCRGXFMX?rtc=1",
-      "image": "//store-images.s-microsoft.com/image/apps.4881.13864993269528338.f679d54e-852a-4c09-8bce-436e836520e4.65efba2b-ffb8-462d-8270-b8aab3712a60",
-      "confirmed": true,
-      "sources": [
-        "ms-display-catalog",
-        "ms-store-search"
-      ],
-      "publisher": "Xbox Game Studios",
-      "playAnywhere": false,
-      "isNew": false
-    },
-    {
       "id": "xboxpc-C2KDNLT2H7DM",
       "storeId": "C2KDNLT2H7DM",
       "name": "Gears 5",
@@ -168,6 +143,31 @@
       ],
       "publisher": "Xbox Game Studios",
       "playAnywhere": true,
+      "isNew": false
+    },
+    {
+      "id": "xboxpc-9P6VZCRGXFMX",
+      "storeId": "9P6VZCRGXFMX",
+      "name": "Halo 3: ODST",
+      "platform": "Xbox PC",
+      "kind": "base",
+      "priceCurrent": 4975,
+      "pricePrevious": 19900,
+      "discountPercent": 75,
+      "currency": "COP",
+      "priceCurrentLabel": "$ 4.975",
+      "pricePreviousLabel": "$ 19.900",
+      "dealEndsAt": "2027-01-07T09:59:59.0000000Z",
+      "dealEndsAtBogota": "2027-01-07 04:59",
+      "url": "https://www.microsoft.com/store/productId/9P6VZCRGXFMX?rtc=1",
+      "image": "//store-images.s-microsoft.com/image/apps.4881.13864993269528338.f679d54e-852a-4c09-8bce-436e836520e4.65efba2b-ffb8-462d-8270-b8aab3712a60",
+      "confirmed": true,
+      "sources": [
+        "ms-display-catalog",
+        "ms-store-search"
+      ],
+      "publisher": "Xbox Game Studios",
+      "playAnywhere": false,
       "isNew": false
     },
     {
